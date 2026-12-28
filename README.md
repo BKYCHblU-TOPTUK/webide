@@ -134,7 +134,7 @@ npm start            # http://localhost:3000
 - `scripts/build-static.mjs`: builds the GitHub Pages site into `dist/`
 - `.github/workflows/compile.yml`, `scripts/ci-compile.mjs`, `compile.js`: free GitHub Actions compile backend
 - `Dockerfile`: self-hosted compile server (`render.yaml` and `hf-space.yml` deploy it to Render or Hugging Face PRO)
-
+  
 ## Troubleshooting uploads
 - **"Failed to open serial port"**: Windows refused to open the port.
   - Pick the right port with 🔌 (not COM1 or a Bluetooth port).
